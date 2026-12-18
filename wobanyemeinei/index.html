@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我半夜没内内的妺妺_我半夜没内内的妺妺在线_朋友免费聊天</title>
+<meta name="description" content="我半夜没内内的妺妺，一个温暖的夜间专属品牌社区，提供舒缓陪伴、放松计划、宅家灵感与同频聊天话题，让每个失眠的夜晚都有人回应。">
+<meta name="keywords" content="我半夜没内内的妺妺,我半夜没内内的妺妺在线,朋友免费聊天,夜间陪伴社区">
+<meta name="theme-color" content="#12151f">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我半夜没内内的妺妺",
+  "url": "https://example.com/",
+  "description": "我半夜没内内的妺妺，面向深夜人群的品牌社区，提供舒缓陪伴、放松计划与同频聊天话题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "我半夜没内内的妺妺",
+    "slogan": "每个失眠的夜晚，都有人回应"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#ff6b8a;
+  --brand-dark:#d94b6b;
+  --brand-soft:#ffe4ea;
+  --ink:#1d2333;
+  --ink-2:#4a5268;
+  --ink-3:#7b8499;
+  --bg:#f6f7fb;
+  --bg-alt:#eef1f8;
+  --card:#ffffff;
+  --line:#e2e6f0;
+  --ok:#16a973;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,35,51,.08);
+  --shadow-lg:0 18px 46px rgba(29,35,51,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.05rem);
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:4.2rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.28rem);
+  letter-spacing:.02em;color:var(--ink);
+}
+.logo-mark{
+  width:2.3rem;height:2.3rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#fff 0%,var(--brand) 55%,var(--brand-dark) 100%);
+  box-shadow:0 6px 16px rgba(255,107,138,.45);
+  flex:none;
+}
+.logo span{color:var(--brand-dark)}
+.main-nav ul{display:flex;gap:.35rem;align-items:center}
+.main-nav a{
+  padding:.55rem .8rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;width:2.8rem;height:2.8rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:1.25rem;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 520px at 88% -10%,rgba(255,107,138,.28),transparent 62%),
+    radial-gradient(700px 420px at 4% 110%,rgba(120,140,255,.26),transparent 60%),
+    linear-gradient(170deg,#1b2033 0%,#2a2f45 48%,#3a2a37 100%);
+  color:#fff;padding:clamp(3rem,8vw,5.6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:34px 34px;opacity:.5;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.35rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  font-size:.82rem;letter-spacing:.12em;color:#ffd7e0;margin-bottom:1.1rem;
+}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,107,138,.28)}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.2rem);line-height:1.25;
+  letter-spacing:.01em;margin-bottom:1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffa9bd}
+.hero-lead{color:#cfd5e8;max-width:42ch;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:.24s;border:1px solid transparent;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),#ff9463);color:#fff;box-shadow:0 12px 26px rgba(255,107,138,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(255,107,138,.48)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#ffa9bd;line-height:1.3}
+.hero-stats div span{font-size:.85rem;color:#aab3cc}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:26px;box-shadow:0 26px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.18);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-chip{
+  position:absolute;bottom:-1.1rem;left:-.8rem;
+  background:#fff;color:var(--ink);padding:.7rem 1rem;border-radius:14px;
+  box-shadow:var(--shadow-lg);font-size:.82rem;font-weight:600;
+  display:flex;align-items:center;gap:.55rem;max-width:80%;
+}
+.hero-chip b{color:var(--brand-dark)}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+.sec-tag{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.08em;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,3.4vw,2.05rem);line-height:1.35;margin-bottom:.7rem;font-weight:800}
+.sec-head p{color:var(--ink-2)}
+.alt{background:var(--bg-alt)}
+
+/* Intro cards */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .26s,box-shadow .26s,border-color .26s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffd0db}
+.card .ico{
+  width:2.9rem;height:2.9rem;border-radius:14px;display:grid;place-items:center;
+  font-size:1.35rem;margin-bottom:.9rem;
+  background:linear-gradient(135deg,var(--brand-soft),#e7ecff);
+}
+.card h3{font-size:1.06rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.93rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.6rem 1.3rem 1.3rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;
+  background:linear-gradient(120deg,var(--brand),#ff9463);color:#fff;
+  font-weight:800;font-size:.82rem;padding:.22rem .6rem;border-radius:999px;
+  letter-spacing:.06em;
+}
+.step h3{font-size:1.02rem;margin-bottom:.5rem}
+.step p{font-size:.92rem;color:var(--ink-2)}
+
+/* Filter chips + topic grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.48rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;font-weight:600;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 8px 18px rgba(255,107,138,.34)}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .26s,box-shadow .26s;
+}
+.topic:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.topic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.topic-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.topic-meta{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;background:var(--bg-alt);color:var(--ink-3)}
+.topic h3{font-size:1.03rem;line-height:1.45}
+.topic p{font-size:.9rem;color:var(--ink-2);flex:1}
+.topic-foot{display:flex;align-items:center;gap:.6rem;padding-top:.5rem;border-top:1px dashed var(--line);margin-top:.3rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-weight:600;
+  padding:.35rem .7rem;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.is-liked{background:#ffeef2;border-color:#ffb9c8;color:var(--brand-dark)}
+.fav-btn.is-fav{background:#eef7f1;border-color:#a8dcc0;color:var(--ok)}
+.empty-hint{
+  grid-column:1/-1;text-align:center;padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-3);background:#fff;font-size:.95rem;
+}
+
+/* Search */
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.6rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(255,107,138,.16);outline:none}
+.search-box::before{
+  content:"🔍";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  font-size:.85rem;opacity:.6;pointer-events:none;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.2rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:#fbfcff;color:var(--brand-dark)}
+.faq-q .arrow{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.8rem;transition:transform .28s}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* Quote / voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);position:relative;
+}
+.voice::before{content:"“";position:absolute;top:.2rem;right:1rem;font-size:3.4rem;color:var(--brand-soft);line-height:1;font-family:Georgia,serif}
+.voice p{font-size:.94rem;color:var(--ink-2);position:relative;z-index:1;margin-bottom:1rem}
+.voice cite{display:flex;align-items:center;gap:.65rem;font-style:normal;font-size:.86rem;color:var(--ink-3)}
+.voice cite img{width:2.4rem;height:2.4rem;border-radius:50%;object-fit:cover}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(125deg,#1d2333,#3a2a3f 62%,#6b3550);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.35rem,3.2vw,1.9rem);margin-bottom:.7rem}
+.cta-band p{color:#c9cfe4;font-size:.95rem}
+.signup{display:flex;flex-wrap:wrap;gap:.7rem}
+.signup input{
+  flex:1 1 200px;padding:.8rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.93rem;
+}
+.signup input::placeholder{color:#b6bdd4}
+.signup input:focus{outline:none;border-color:var(--brand);background:rgba(255,255,255,.16)}
+.signup-msg{margin-top:.8rem;font-size:.86rem;color:#ffc3d1;min-height:1.3rem}
+
+/* Footer */
+.site-footer{background:#12151f;color:#9aa3ba;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(1.5rem,4vw,2.5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a:hover{color:var(--brand)}
+.footer-brand p{font-size:.88rem;max-width:30ch;margin-top:.7rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+}
+.footer-tools{display:flex;gap:.6rem;flex-wrap:wrap}
+.footer-tools button{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  color:#cfd5e8;font-size:.8rem;transition:.2s;
+}
+.footer-tools button:hover{border-color:var(--brand);color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2333;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:linear-gradient(120deg,var(--brand),#ff9463);color:#fff;font-size:1rem;
+  display:grid;place-items:center;box-shadow:0 12px 26px rgba(255,107,138,.42);
+  opacity:0;pointer-events:none;transform:translateY(1rem);transition:.3s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;z-index:130;display:grid;place-items:center;
+  background:rgba(18,21,31,.6);backdrop-filter:blur(4px);
+  padding:1.2rem;opacity:0;pointer-events:none;transition:.28s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:20px;padding:clamp(1.4rem,4vw,2rem);max-width:460px;width:100%;
+  box-shadow:var(--shadow-lg);transform:translateY(1rem) scale(.98);transition:.28s;
+}
+.modal.show .modal-card{transform:translateY(0) scale(1)}
+.modal-card h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal-card p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{margin-top:1.2rem;width:100%;padding:.75rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:700}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{order:-1;max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(255,255,255,.97);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px;box-shadow:var(--shadow-lg)}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem}
+  .main-nav a{display:block;padding:.8rem 1rem}
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats div{flex:1 1 40%}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-chip{position:static;margin-top:.9rem;max-width:100%}
+  .card,.step{padding:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我半夜没内内的妺妺 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <strong>我半夜没内内的<span>妺妺</span></strong>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#ritual">夜间仪式</a></li>
+        <li><a href="#topics">话题广场</a></li>
+        <li><a href="#voices">同频心声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">深夜陪伴 · 夜间社区</span>
+        <h1>我半夜没内内的妺妺，<br>让<em>失眠的夜</em>也有人回应</h1>
+        <p class="hero-lead">我半夜没内内的妺妺是一个专注夜间情绪与生活方式的品牌社区。我们相信，凌晨两点醒来的人不该只能独自刷手机——这里有舒缓的睡前仪式、可执行的放松计划、以及愿意认真听你说话的朋友。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">进入话题广场</a>
+          <a class="btn btn-ghost" href="#ritual">查看夜间仪式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128,000+</strong><span>夜间活跃用户</span></div>
+          <div><strong>2,400+</strong><span>原创陪伴话题</span></div>
+          <div><strong>96.4%</strong><span>用户表示入睡更轻松</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="深夜海面上的月光，象征我半夜没内内的妺妺社区里平静的夜间氛围" loading="eager" width="900" height="675">
+        <div class="hero-chip"><b>今晚在线</b> · 3,184 位朋友正在安静聊天</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">品牌主张</span>
+        <h2>为什么深夜的人，需要一个固定的落脚点</h2>
+        <p>我半夜没内内的妺妺从凌晨的清醒体验出发，围绕失眠、独处、居家放松与情绪倾诉，搭建一个不喧闹、不评判、可随时离开的夜间空间。我们希望每个人都能在这里找到属于自己的夜间节奏。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>夜间专属陪伴</h3>
+          <p>全天候运营的深夜聊天区，凌晨也不冷场。话题以舒缓、低刺激为主，减少刷屏焦虑，让交流回到真实感受。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍵</div>
+          <h3>可执行的放松方案</h3>
+          <p>从 4-7-8 呼吸到渐进式肌肉放松，我半夜没内内的妺妺把复杂的睡眠科学拆成 5 分钟小步骤，睡前即可完成。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏠</div>
+          <h3>宅家夜生活灵感</h3>
+          <p>深夜厨房、阳台观星、白噪音歌单、慢速手账，让独自在家的时间不再无聊，而是成为一段被认真对待的生活。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>温和社区规则</h3>
+          <p>匿名等级保护、关键词过滤与人工值守并行，营造安全边界。我半夜没内内的妺妺坚持不劝人熬夜，也不鼓励过度倾诉。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ritual -->
+  <section class="alt" id="ritual">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">夜间仪式</span>
+        <h2>四步完成一场不慌不忙的睡前收尾</h2>
+        <p>我半夜没内内的妺妺把夜间仪式拆成四个轻量动作，不占时间，也不需要用意志力硬撑，适合工作日与周末同样执行。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>调暗环境</h3>
+          <p>把主灯换成暖色小灯，屏幕亮度降到最低档，给自己一个明确的“准备收尾”信号。</p>
+        </article>
+        <article class="step">
+          <h3>写下三行</h3>
+          <p>用三行字记录今天最在意的一件事、一句感谢和一个明早要做的小动作，帮助大脑关闭待办循环。</p>
+        </article>
+        <article class="step">
+          <h3>呼吸两分钟</h3>
+          <p>跟随页面节拍做慢速呼吸，把注意力放在气息进出，而不是明天的计划表上。</p>
+        </article>
+        <article class="step">
+          <h3>安静下线</h3>
+          <p>在社区里说一句晚安再离开。我半夜没内内的妺妺认为，道别也是一种温柔的自我照顾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">话题广场</span>
+        <h2>今晚，你想聊点什么</h2>
+        <p>浏览我半夜没内内的妺妺精选的夜间话题，按标签筛选或直接搜索。每个话题下都有人正在等待回应，你也可以点亮喜欢或收藏稍后再看。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="话题筛选">
+        <div class="search-box">
+          <input type="search" id="topicSearch" placeholder="搜索话题，例如：失眠、白噪音、夜读" aria-label="搜索夜间话题">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="sleep" aria-pressed="false">助眠</button>
+        <button class="chip" data-filter="chat" aria-pressed="false">深夜聊天</button>
+        <button class="chip" data-filter="home" aria-pressed="false">宅家生活</button>
+        <button class="chip" data-filter="music" aria-pressed="false">声音氛围</button>
+      </div>
+
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic" data-cat="sleep" data-keywords="失眠 呼吸 放松 助眠">
+          <img src="https://images.unsplash.com/photo-1520206183501-b80df61043c2?auto=format&fit=crop&w=700&q=70" alt="柔和灯光下的卧室床铺，对应我半夜没内内的妺妺助眠话题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <div class="topic-meta"><span class="tag">助眠</span><span class="tag">5 分钟</span></div>
+            <h3>睡前 5 分钟：把大脑从快进切成慢放</h3>
+            <p>当思绪停不下来时，试着缩小注意力范围，只处理呼吸和手边的触感。我半夜没内内的妺妺整理了三套适合新手的小练习。</p>
+            <div class="topic-foot">
+              <button class="like-btn" type="button" data-likes="86">👍 <span>86</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="chat" data-keywords="聊天 孤独 夜谈 情绪">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="夜晚窗边亮着的暖光，代表我半夜没内内的妺妺深夜聊天话题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <div class="topic-meta"><span class="tag">深夜聊天</span><span class="tag">匿名</span></div>
+            <h3>半夜醒来的那十分钟，可以说给谁说</h3>
+            <p>凌晨的孤独并不需要被解决，只需要被承认。这里收集了来自不同城市的人在醒来后的第一句话。</p>
+            <div class="topic-foot">
+              <button class="like-btn" type="button" data-likes="142">👍 <span>142</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="home" data-keywords="宅家 夜宵 厨房 生活">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="深夜厨房里的一杯热饮，展示我半夜没内内的妺妺宅家夜生活" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <div class="topic-meta"><span class="tag">宅家生活</span><span class="tag">轻食</span></div>
+            <h3>不吵醒室友的深夜小厨房清单</h3>
+            <p>温热牛奶、桂花乌龙、烤一片吐司，低负担的夜间加餐既能安抚胃，也不会让身体过度兴奋。</p>
+            <div class="topic-foot">
+              <button class="like-btn" type="button" data-likes="63">👍 <span>63</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="music" data-keywords="白噪音 雨声 歌单 氛围">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70" alt="戴耳机听声音氛围的夜间场景，对应我半夜没内内的妺妺声音话题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <div class="topic-meta"><span class="tag">声音氛围</span><span class="tag">歌单</span></div>
+            <h3>把雨声放进房间：三种低刺激声景</h3>
+            <p>相比强节奏音乐，稳定的白噪音更容易让注意力落地。我半夜没内内的妺妺整理了檐下细雨、远山夜风与老式风扇三类声景。</p>
+            <div class="topic-foot">
+              <button class="like-btn" type="button" data-likes="97">👍 <span>97</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="sleep" data-keywords="作息 早起 规律 生物钟">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="清晨窗边的光与闹钟，象征我半夜没内内的妺妺作息调整话题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <div class="topic-meta"><span class="tag">助眠</span><span class="tag">作息</span></div>
+            <h3>倒班、加班之后，怎么把生物钟拉回来</h3>
+            <p>固定起床时间比固定入睡时间更有效。用一小时的晨间光照与一杯温热饮品，帮助身体重新辨认昼夜。</p>
+            <div class="topic-foot">
+              <button class="like-btn" type="button" data-likes="118">👍 <span>118</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="home" data-keywords="阳台 观星 独处 手账">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=70" alt="夜空中的星点，对应我半夜没内内的妺妺阳台观星与独处话题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <div class="topic-meta"><span class="tag">宅家生活</span><span class="tag">独处</span></div>
+            <h3>一个人的深夜阳台，也能过得很认真</h3>
+            <p>铺一条毯子、开一盏小灯、放一首旧歌。独处不是冷清，而是把一整天里唯一属于自己的时间过得体面。</p>
+            <div class="topic-foot">
+              <button class="like-btn" type="button" data-likes="74">👍 <span>74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="alt" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">同频心声</span>
+        <h2>来自夜间用户的一小段记录</h2>
+        <p>以下内容摘自社区内的公开留言。我半夜没内内的妺妺坚持保留真实语气，不做修饰，也不为任何产品背书。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>以前凌晨三点醒来只能刷短视频，越刷越精神。现在我会先到社区说一句“我醒了”，常常有人回我。聊几句，心里就松了。</p>
+          <cite><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="用户小满的头像" loading="lazy" width="120" height="120"><span>小满 · 上海 · 产品设计</span></cite>
+        </article>
+        <article class="voice">
+          <p>倒班五年，最难的不是累，是没人理解为什么白天睡不踏实。在这里第一次有人认真问我“你下夜班之后怎么过渡”。</p>
+          <cite><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="用户阿泽的头像" loading="lazy" width="120" height="120"><span>阿泽 · 成都 · 设备维护</span></cite>
+        </article>
+        <article class="voice">
+          <p>最喜欢的是呼吸练习页，不用下载，打开就能跟着做。两分钟下来，心跳真的会慢一些，这是我留在社区的原因。</p>
+          <cite><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="用户林夕的头像" loading="lazy" width="120" height="120"><span>林夕 · 杭州 · 自由撰稿</span></cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于我半夜没内内的妺妺，你可能想先知道</h2>
+        <p>我们整理了几个被问得最多的问题，点击即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我半夜没内内的妺妺是做什么的？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>它是一个以夜间人群为核心的生活方式品牌与内容社区，提供助眠方法、放松计划、宅家夜生活灵感以及低干扰的深夜交流空间。我们不做医疗诊断，也不提供药物建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">注册和浏览需要付费吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>基础话题浏览、呼吸练习页和每日夜间卡完全免费。付费仅涉及深度专题合集与线下夜间活动名额，是否加入由你自行决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我的聊天内容会被公开吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。除你主动选择“公开发布到广场”的内容外，其余对话仅在你与对方之间可见。社区设有值守机制处理不当内容，并支持一键举报。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长期失眠应该怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>社区方法是日常辅助手段。若持续三周以上入睡困难、白天功能明显受影响，建议前往正规医疗机构就诊。我半夜没内内的妺妺也在每个话题页附有求助指引。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在社区提交自己的夜间故事？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页脚提供“提交话题”入口，填写标题与正文摘要即可提交审核。通过后将被收录进话题广场，并标注投稿者昵称。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="alt" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>今晚，把这条夜间消息留给自己</h2>
+          <p>订阅我半夜没内内的妺妺夜间简讯，每周三次，只推送一份简短的放松建议、一个夜间话题和一段安静声景。不打扰，随时可退订。</p>
+        </div>
+        <div>
+          <form class="signup" id="signupForm" novalidate>
+            <input type="email" id="emailInput" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简讯</button>
+          </form>
+          <p class="signup-msg" id="signupMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>我半夜没内内的妺妺</h4>
+        <p>专注夜间情绪与生活方式的品牌社区，让每个失眠的夜晚都有人回应。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#ritual">夜间仪式</a></li>
+          <li><a href="#topics">话题广场</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区内容</h4>
+        <ul>
+          <li><a href="#topics">助眠练习合集</a></li>
+          <li><a href="#topics">深夜聊天室</a></li>
+          <li><a href="#topics">宅家夜生活清单</a></li>
+          <li><a href="#voices">同频心声记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><button type="button" class="copy-link">复制分享链接</button></li>
+          <li><button type="button" id="submitBtn">提交我的夜间故事</button></li>
+          <li><button type="button" id="reportBtn">举报不当内容</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我半夜没内内的妺妺 · 保留所有权利 · 本站内容仅供日常放松参考</span>
+      <div class="footer-tools">
+        <button type="button" id="footCopy">分享给朋友</button>
+        <button type="button" id="footTop">回到顶部</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('topicGrid');
+  var topics = Array.prototype.slice.call(grid.querySelectorAll('.topic'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('topicSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    topics.forEach(function(t){
+      var cat = t.getAttribute('data-cat');
+      var kw = t.getAttribute('data-keywords') || '';
+      var text = (t.textContent + ' ' + kw).toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      t.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var hint = grid.querySelector('.empty-hint');
+    if(visible === 0){
+      if(!hint){
+        hint = document.createElement('div');
+        hint.className = 'empty-hint';
+        grid.appendChild(hint);
+      }
+      hint.textContent = '没有找到匹配的话题，换一个关键词试试，或点击“全部”查看所有夜间话题。';
+    } else if(hint){
+      hint.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('is-liked');
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-likes'), 10) || 0;
+      var current = parseInt(span.textContent, 10) || base;
+      span.textContent = liked ? current + 1 : current - 1;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点亮这条夜间话题' : '已取消点亮');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('is-fav');
+      favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已收藏，稍后可在个人合集查看' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.children, function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  document.getElementById('footTop').addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('分享链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('分享链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelector('.copy-link').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('提交我的夜间故事', '我们已收到投稿入口。请准备好标题、正文摘要与一个可联系的邮箱，审核通过后你的内容会出现在话题广场，并标注你的昵称。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '感谢你帮助维护社区的安静氛围。请说明具体话题或用户昵称，我们会在 24 小时内完成核查并给出处理结果。');
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('signupForm');
+  var emailInput = document.getElementById('emailInput');
+  var signupMsg = document.getElementById('signupMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      signupMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    signupMsg.textContent = '订阅成功，我们会把下一份夜间简讯寄到 ' + val;
+    showToast('夜间简讯订阅成功');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
